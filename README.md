@@ -1,4 +1,4 @@
-# 🛒 AI Smart Grocery Checkout System
+# 🛒 ScanCart: AI Smart Grocery Checkout
 
 A production-style full-stack AI application that uses an **ensemble of EfficientNetB0 + ResNet50** to classify grocery items from a live webcam feed in real-time.
 
