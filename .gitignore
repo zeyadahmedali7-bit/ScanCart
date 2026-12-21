@@ -1,0 +1,19 @@
+# Dependencies & environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Build output
+frontend/dist/
+
+# Large files (models are attached to the GitHub Release, datasets are not committed)
+*.pth
+custom_grocery_dataset/
+grocery_split_dataset/
+
+# Secrets & OS junk
+.env
+.DS_Store
